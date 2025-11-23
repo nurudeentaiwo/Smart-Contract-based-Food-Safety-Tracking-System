@@ -117,7 +117,6 @@
         corrective-actions: (string-ascii 500)
     }
 )
-
 ;; Temperature Logs - Critical for food safety
 (define-map temperature-logs
     { product-id: uint, log-id: uint }
