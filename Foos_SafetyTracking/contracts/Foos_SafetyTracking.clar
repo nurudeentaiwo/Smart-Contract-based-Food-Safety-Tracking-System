@@ -277,7 +277,6 @@
 )
 
 ;; Public functions
-
 ;; Register a supply chain participant
 (define-public (register-participant
     (name (string-ascii 200))
