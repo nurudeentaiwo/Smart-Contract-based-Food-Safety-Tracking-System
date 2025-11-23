@@ -70,7 +70,6 @@
         is-organic: bool
     }
 )
-
 ;; Supply Chain Participants
 (define-map participants
     { participant: principal }
