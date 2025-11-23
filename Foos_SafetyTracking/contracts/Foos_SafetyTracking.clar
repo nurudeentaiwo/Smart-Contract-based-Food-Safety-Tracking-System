@@ -316,7 +316,6 @@
         (ok true)
     )
 )
-
 ;; Create a new batch
 (define-public (create-batch
     (batch-number (string-ascii 50))
