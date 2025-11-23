@@ -128,7 +128,6 @@
         within-range: bool
     }
 )
-
 ;; Track temperature log count per product
 (define-map temp-log-count
     { product-id: uint }
