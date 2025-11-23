@@ -577,7 +577,6 @@
         (ok new-recall-id)
     )
 )
-
 ;; Mark product as recalled
 (define-public (mark-product-recalled (product-id uint))
     (let
