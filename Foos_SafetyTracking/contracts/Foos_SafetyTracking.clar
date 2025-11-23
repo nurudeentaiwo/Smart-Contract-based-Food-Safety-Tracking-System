@@ -503,7 +503,6 @@
         (ok new-log-id)
     )
 )
-
 ;; Conduct quality inspection
 (define-public (conduct-inspection
     (product-id uint)
